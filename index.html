@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguro Itaú - Proteção Total VAMOS OFERTAR PARA TODOS CLIENTES QUE TEM O SERVIÇO DISPONIVEL, EXCETO CLIENTES ATRITO</title>
+  <style>
+    :root {
+      --azul-escuro: #003366;
+      --laranja: #FF6600;
+      --azul-claro: #e6f0ff;
+      --cinza-claro: #f4f4f9;
+      --branco: #ffffff;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: var(--laranja); /* Fundo laranja */
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: var(--azul-escuro);
+      color: var(--branco);
+      padding: 30px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    header img {
+      position: absolute;
+      left: 20px;
+      top: 15px;
+      height: 50px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: var(--branco);
+      border-radius: 12px;
+      box-shadow: 0px 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .tabs {
+      display: flex;
+      margin-top: 20px;
+      border-bottom: 2px solid #ccc;
+    }
+
+    .tab {
+      flex: 1;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--cinza-claro);
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+      border-radius: 6px 6px 0 0;
+      margin-right: 2px;
+    }
+
+    .tab.active {
+      background: var(--laranja);
+      color: var(--branco);
+    }
+
+    .tab-content {
+      display: none;
+      padding: 20px;
+      background: var(--azul-claro);
+      border-left: 5px solid var(--laranja);
+      border-radius: 0 0 8px 8px;
+      margin-top: -2px;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .tab-content h3 {
+      margin-top: 0;
+      color: var(--azul-escuro);
+    }
+
+    .tab-content ul {
+      padding-left: 20px;
+    }
+
+    .highlight {
+      color: var(--laranja);
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    .offer-example {
+      background: var(--branco);
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border-left: 4px solid var(--laranja);
+    }
+
+    .offer-example h4 {
+      margin: 5px 0;
+      color: var(--azul-escuro);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 1.5em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      header img {
+        height: 40px;
+        top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Logo_Itau.svg/2560px-Logo_Itau.svg.png" alt="Logo Itaú">
+    <h1>Seguro Itaú - Proteção Total</h1>
+    <p>Segurança completa para seu cartão, bens e ainda concorra a prêmios semanais!</p>
+  </header>
+
+  <div class="container">
+    <div class="tabs">
+      <div class="tab active" onclick="openTab('benefits')">Benefícios do Seguro</div>
+      <div class="tab" onclick="openTab('offers')">Exemplos de Oferta</div>
+    </div>
+
+    <div id="benefits" class="tab-content active">
+      <h3>Benefícios do Seguro Itaú</h3>
+      <ul>
+        <li><strong>Começa a valer:</strong> a partir das 24h (meia noite) do 1° pagamento.</li>
+        <li><strong>Saque, Transações e Compras sob Coação:</strong> Ressarcimento de prejuízos financeiros em caso de coação física ou moral com uso de arma.</li>
+        <li><strong>Roubo ou Furto após Saque:</strong> Dinheiro sacado protegido até 8h após o saque.</li>
+        <li><strong>Bolsa Protegida:</strong> Itens roubados ou furtados junto ao cartão (bolsa, mochila, celular, relógio, notebook, passaporte, chave de veículo etc.).</li>
+        <li><strong>Compra com Cartão:</strong> Bens adquiridos com cartão protegidos por até 24h após o recebimento.</li>
+        <li><strong>Morte Acidental ou Invalidez:</strong> Pagamento ao segurado ou beneficiários em caso de crime.</li>
+        <li><strong>Diária Única por Internação:</strong> Pagamento se hospitalizado mais de 12h devido a crime.</li>
+        <li class="highlight">Concorrendo a prêmios semanais de R$10.000 pela Loteria Federal!</li>
+      </ul>
+    </div>
+
+    <div id="offers" class="tab-content">
+      <h3>Exemplos de Oferta por Demanda</h3>
+
+      <div class="offer-example">
+        <h4>Golpe ou Fraude</h4>
+        <p>Enquanto processa suas informações aqui no sistema, vou aproveitar pra te passar uma excelente informação:</p>
+        <p><strong>Abordagem:</strong> "NOME DO CLIENTE, percebi que seu cartão/conta não possui o seguro cartão protegido, quase 90% dos nossos clientes têm o serviço ativo, e com ele você pode se proteger de diversas situações envolvendo seu cartão, por apenas R$9,90/mês."</p>
+        <p><strong>Argumentação:</strong> "Nosso seguro garante o ressarcimento dos prejuízos financeiros decorrentes de saques, compras e transações financeiras realizadas com o cartão ou transações sob coação física ou moral."</p>
+        <p><strong>Benefício do Produto:</strong> Proteção completa de dinheiro, cartão e itens pessoais. Participação no sorteio semanal de R$10.000.</p>
+        <p>Isso mesmo, com o seguro ativo, seu cartão fica protegido e toda semana você vai concorrer a 10 mil reais, pagando apenas centavos durante o dia, toda semana temos ganhadores, o valor do serviço é descontado direto na sua conta.</p>
+        <p class="highlight"><strong>Fechamento:</strong> por aproximadamente 0,33 centavos ao dia, posso ativar seu seguro e proteção em sua conta?</p>
+      </div>
+
+      <div class="offer-example">
+        <h4>Segunda Via de Cartão</h4>
+        <p>Enquanto processa suas informações aqui no sistema, vou aproveitar pra te passar uma excelente informação:</p>
+        <p><strong>Abordagem:</strong> "NOME DO CLIENTE, percebi que seu cartão/conta não possui o seguro cartão protegido, quase 90% dos nossos clientes têm o serviço ativo, e com ele você pode se proteger de diversas situações envolvendo seu cartão, por apenas R$9,90/mês."</p>
+        <p><strong>Argumentação:</strong> "Compras realizadas com cartão estão cobertas por até 24h após recebimento. Além disso, roubo ou furto de dinheiro sacado também está protegido."</p>
+        <p><strong>Benefício do Produto:</strong> Segurança total para compras e pertences, e participação no sorteio semanal de R$10.000.</p>
+        <p>Isso mesmo, com o seguro ativo, seu cartão fica protegido e toda semana você vai concorrer a 10 mil reais, pagando apenas centavos durante o dia, toda semana temos ganhadores, o valor do serviço é descontado direto na sua conta.</p>
+        <p class="highlight"><strong>Fechamento:</strong> por aproximadamente 0,33 centavos ao dia, posso ativar seu seguro e proteção em sua conta?</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function openTab(tabName) {
+      document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+      document.querySelector(`.tab[onclick*="${tabName}"]`).classList.add('active');
+      document.getElementById(tabName).classList.add('active');
+    }
+  </script>
+</body>
+</html>
